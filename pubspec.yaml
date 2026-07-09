@@ -1,0 +1,44 @@
+name: run_wars
+description: RunWars - GPS, Run Mode e War Mode
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # GPS e permissões
+  geolocator: ^10.1.0
+  permission_handler: ^11.0.0
+
+  # Google Maps
+  google_maps_flutter: ^2.6.1
+
+  # Geocoding (nomes reais dos territórios)
+  geocoding: ^2.1.0
+
+  # Armazenamento Local auxiliar
+  shared_preferences: ^2.3.5
+
+  # Firebase (para login, ranking, etc.)
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  google_sign_in: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
